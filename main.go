@@ -10,5 +10,5 @@ type kv struct {
 func main() {
 	//day1.RunPart1()
 	//day1.RunPart2()
-	day2.RunPart1()
+	day2.RunPart2()
 }
